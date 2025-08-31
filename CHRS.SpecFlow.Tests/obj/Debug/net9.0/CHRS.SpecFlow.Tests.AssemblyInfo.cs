@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CHRS.SpecFlow.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+21efa3e7b04efb0876c3b307f45a92ac5bce4abc")]
 [assembly: System.Reflection.AssemblyProductAttribute("CHRS.SpecFlow.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CHRS.SpecFlow.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
