@@ -1,0 +1,16 @@
+Feature: Evaluar méritos de un postulante # features/evaluacion_meritos.feature:1
+
+  Scenario: Calcular puntaje total de un postulante         # features/evaluacion_meritos.feature:3
+    Given que el postulante tiene 10 puntos por experiencia # features/steps/evaluacion_meritos_steps.py:3
+    And tiene 5 puntos por formación académica              # features/steps/evaluacion_meritos_steps.py:15
+    And tiene 3 puntos por publicaciones                    # features/steps/evaluacion_meritos_steps.py:19
+    When se calcula el puntaje total                        # features/steps/evaluacion_meritos_steps.py:23
+    Then el resultado debe ser 18 puntos                    # features/steps/evaluacion_meritos_steps.py:31
+
+  Scenario: Calcular puntaje con valores diferentes        # features/evaluacion_meritos.feature:10
+    Given que el postulante tiene 7 puntos por experiencia # features/steps/evaluacion_meritos_steps.py:3
+    And tiene 4 puntos por formación académica             # features/steps/evaluacion_meritos_steps.py:15
+    And tiene 2 puntos por publicaciones                   # features/steps/evaluacion_meritos_steps.py:19
+    When se calcula el puntaje total                       # features/steps/evaluacion_meritos_steps.py:23
+    Then el resultado debe ser 13 puntos                   # features/steps/evaluacion_meritos_steps.py:31
+
